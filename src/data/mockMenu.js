@@ -51,7 +51,7 @@ export const mockMenu = [
     isVeg: true,
     tags: ["Bestseller"],
     description: "Soft paneer cubes cooked in rich onion-tomato-cashew gravy.",
-    image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc0?auto=format&fit=crop&q=80&w=800",
+    image: "https://cdn.palmbeachillustrated.com/wp-content/uploads/sites/78/2019/08/Indianspread.jpg",
     available: true
   },
   {
@@ -106,7 +106,7 @@ export const mockMenu = [
     isVeg: true,
     tags: [],
     description: "Fragrant basmati rice cooked with vegetables, mint, and biryani masala.",
-    image: "https://images.unsplash.com/photo-1512621843615-5629991be240?auto=format&fit=crop&q=80&w=800",
+    image: "https://lentillovingfamily.com/wp-content/uploads/2025/08/jeera-rice-1.jpg",
     available: true
   },
   {
@@ -117,7 +117,7 @@ export const mockMenu = [
     isVeg: false,
     tags: ["Bestseller"],
     description: "Boneless chicken marinated in spices and grilled in tandoor.",
-    image: "https://images.unsplash.com/photo-1599487488020-03146f88bc0b?auto=format&fit=crop&q=80&w=800",
+    image: "https://simshomekitchen.com/wp-content/uploads/2022/04/Tandoori-chicken-skewers-on-a-white-plate-with-flat-bread-in-the-background-on-a-blue-table.jpg?auto=format&fit=crop&q=80&w=800",
     available: true
   },
   {
@@ -205,7 +205,7 @@ export const mockMenu = [
     isVeg: true,
     tags: [],
     description: "Basmati rice tempered with cumin and ghee.",
-    image: "https://images.unsplash.com/photo-1512621843615-5629991be240?auto=format&fit=crop&q=80&w=800",
+    image: "https://lentillovingfamily.com/wp-content/uploads/2025/08/jeera-rice-1.jpg",
     available: true
   },
   {
@@ -257,12 +257,12 @@ export const mockMenu = [
 export const categories = [
   { name: "Royal Mughlai Specials", subtitle: "Signature rich royal delicacies", image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=80&w=800" },
   { name: "Biryani", subtitle: "Fragrant dum-cooked rice classics", image: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80&w=800" },
-  { name: "Tandoor & Kebabs", subtitle: "Smoky grilled favourites", image: "https://images.unsplash.com/photo-1599487488020-03146f88bc0b?auto=format&fit=crop&q=80&w=800" },
-  { name: "North Indian Veg", subtitle: "Creamy and comforting veg dishes", image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc0?auto=format&fit=crop&q=80&w=800" },
+  { name: "Tandoor & Kebabs", subtitle: "Smoky grilled favourites", image: "https://simshomekitchen.com/wp-content/uploads/2022/04/Tandoori-chicken-skewers-on-a-white-plate-with-flat-bread-in-the-background-on-a-blue-table.jpg?auto=format&fit=crop&q=80&w=800" },
+  { name: "North Indian Veg", subtitle: "Creamy and comforting veg dishes", image: "https://cdn.palmbeachillustrated.com/wp-content/uploads/sites/78/2019/08/Indianspread.jpg" },
   { name: "North Indian Non-Veg", subtitle: "Bold curries and meat specials", image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&q=80&w=800" },
   { name: "Chinese", subtitle: "Indo-Chinese crowd favourites", image: "https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?auto=format&fit=crop&q=80&w=800" },
   { name: "Breads", subtitle: "Fresh from the tandoor", image: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=800" },
-  { name: "Rice", subtitle: "Perfect pairings for your curry", image: "https://images.unsplash.com/photo-1512621843615-5629991be240?auto=format&fit=crop&q=80&w=800" },
+  { name: "Rice", subtitle: "Perfect pairings for your curry", image: "https://lentillovingfamily.com/wp-content/uploads/2025/08/jeera-rice-1.jpg" },
   { name: "Desserts", subtitle: "Sweet royal endings", image: "https://images.unsplash.com/photo-1511018556340-d16986a1c194?auto=format&fit=crop&q=80&w=800" },
   { name: "Beverages", subtitle: "Refreshing drinks and coolers", image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=800" }
 ];
