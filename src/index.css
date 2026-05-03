@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-black-900: #020202;
+  --color-black-800: #050505;
+  --color-black-700: #0B0B0B;
+  --color-black-600: #111111;
+  --color-gold-400: #F5D77B;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #C9A227;
+  --color-ivory-100: #F8F3E7;
+  --color-ivory-200: #C9C0A8;
+
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black-800 text-ivory-100 font-sans antialiased;
+    background-image: radial-gradient(circle at top right, rgba(212, 175, 55, 0.05), transparent 40%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-black-700/60 backdrop-blur-md border border-gold-500/20 shadow-xl;
+  }
+  
+  .gold-gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600;
+  }
+
+  .premium-card {
+    @apply bg-black-700 rounded-2xl border border-black-600 overflow-hidden shadow-lg transition-all duration-300;
+  }
+  
+  .premium-card:hover {
+    @apply border-gold-500/30 shadow-[0_4px_20px_rgba(212,175,55,0.1)];
+  }
+
+  /* Custom scrollbar for webkit */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-black-800;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gold-600/30 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gold-500/50;
+  }
+}
